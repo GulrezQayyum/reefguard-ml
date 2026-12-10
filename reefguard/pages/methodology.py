@@ -18,11 +18,19 @@ def render() -> None:
 
     st.markdown("### Dataset origin and scope")
     st.write(
-        f"The project pilot was extracted from the Global Coral Bleaching Database for the "
-        f"Florida Reef Resilience Program (FRRP), using the read-only project query. It contains "
+        f"The project pilot is an extracted Florida Reef Resilience Program (FRRP) subset "
+        f"(`Data_Source = 2`) of the Global Coral Bleaching Database, not the full database. "
+        f"The read-only project query returns "
         f"{len(data):,} observations from {int(data['Date_Year'].min())} to "
         f"{int(data['Date_Year'].max())}. These are historical sample observations, not a live feed. "
         "The repository README records the source database as Global_Coral_Bleaching_Database_SQLite_11_24_21.db."
+    )
+    st.markdown(
+        "Source: van Woesik, R. & Kratochwill, C. (2022), *Global Coral Bleaching Database* "
+        "(SQLite, v1) [Data set]. Springer Nature Figshare "
+        "([DOI](https://doi.org/10.6084/m9.figshare.17076290.v1)). "
+        "FRRP source acknowledgement: Florida Fish and Wildlife Conservation Commission – "
+        "Fish and Wildlife Research Institute (FWC/FWRI)."
     )
     st.write("The target is `Percent_Bleached`, recorded between 0 and 100.")
 

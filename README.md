@@ -77,12 +77,19 @@ training data only. It does not impute missing targets.
 | `Temperature_Mean` | Label retained from source; project documentation identifies Kelvin. |
 | `SSTA`, `SSTA_DHW`, `TSA`, `TSA_DHW`, `Windspeed` | Source field names retained. Units, definitions, and/or temporal windows are not confirmed in available project documentation. |
 
-The source database itself, a full data dictionary, source citation details
-beyond those recorded above, and licensing/redistribution terms are not
-provided here. Public availability of an upstream dataset does not by itself
-establish permission to redistribute this extract. Confirm and document the
-applicable attribution and license before publishing or redistributing the
-data; do not infer a license from the project’s inclusion of the CSV.
+Source dataset citation: van Woesik, R. & Kratochwill, C. (2022). *Global
+Coral Bleaching Database* (SQLite, v1) [Data set]. Springer Nature Figshare.
+[https://doi.org/10.6084/m9.figshare.17076290.v1](https://doi.org/10.6084/m9.figshare.17076290.v1).
+This project CSV is an extracted FRRP subset (`Data_Source = 2`), covering
+2005–2016 with 2,394 observations; it is not the full source database.
+Extraction details are in the query above. Acknowledge the Florida Fish and
+Wildlife Conservation Commission – Fish and Wildlife Research Institute
+(FWC/FWRI) as the FRRP source.
+
+The Figshare record lists CC0 for the compiled database, permitting reuse,
+modification, and redistribution of rights covered by the dedication. CC0
+does not clear rights held by third parties, and no separate FRRP-specific
+license is documented here. A full data dictionary is also not provided.
 
 ## Data preparation and evaluation design
 

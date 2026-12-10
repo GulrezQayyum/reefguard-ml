@@ -16,6 +16,13 @@ def render() -> None:
         'historical bleaching alongside one environmental variable. All charts use observed records only.</p>',
         unsafe_allow_html=True,
     )
+    st.caption(
+        "Data source: extracted FRRP subset (`Data_Source = 2`) of van Woesik & "
+        "Kratochwill’s [Global Coral Bleaching Database (2022, SQLite v1)]"
+        "(https://doi.org/10.6084/m9.figshare.17076290.v1). "
+        "FRRP source acknowledgement: Florida Fish and Wildlife Conservation Commission – "
+        "Fish and Wildlife Research Institute (FWC/FWRI)."
+    )
 
     years = sorted(data["Date_Year"].astype(int).unique())
     filters = st.columns([1.2, 1.7, 1.3], gap="large")
