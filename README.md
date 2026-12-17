@@ -226,9 +226,3 @@ versions, predictions, and reproducible assessments.
 
 Associations and model outputs are descriptive/exploratory; they do not
 establish causation, future bleaching, or reef-level outcomes.
-
-## Homepage image
-
-The homepage uses a remote reef photograph with a solid-color fallback. No
-local hero image is included. Confirm asset licensing and attribution before
-adding or redistributing a local image.
